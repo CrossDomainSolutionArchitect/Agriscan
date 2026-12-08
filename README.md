@@ -169,3 +169,71 @@ Agriscan provides AI-generated information for general guidance only. Results
 are not a substitute for professional agronomic advice. Confirm diagnoses with
 a qualified agricultural extension officer before applying chemical treatments,
 and follow all local regulations and product label instructions.
+
+## Licence and third-party components
+
+### Licence for this repository
+
+The original project-specific material in this repository is made available under the
+**GNU Affero General Public License, version 3 only (AGPL-3.0-only)**. See
+[LICENSE](./LICENSE) for the complete licence text.
+
+Copyright in original material remains with its respective rights holder. This
+licence notice does not transfer ownership of third-party software, models,
+datasets, trademarks, or other materials incorporated into or used by AgriScan.
+
+### AgriScan system-level source availability
+
+This repository contains the React/Vite web application. AgriScan also uses a
+separately hosted inference service and model artefacts. A licence notice in this
+repository alone does not establish that every component of the deployed
+AgriScan service has been published or that every third-party licensing
+obligation has been discharged.
+
+For the Ultralytics YOLO component, CDSA is following the AGPL-3.0 Community
+route. The corresponding source, deployment configuration, modifications,
+training/inference scripts and applicable model artefacts for the integrated
+service must be made available in a manner that satisfies the AGPL-3.0 terms.
+Until that system-level source review is complete, this repository update
+should not be represented as proof that the entire deployed service is fully
+AGPL-compliant.
+
+### Third-party components and data
+
+AgriScan depends on third-party libraries, services, pretrained model
+components and datasets. Those materials remain subject to their own
+copyrights, licences and terms. Nothing in this repository's licence grants
+rights beyond those the relevant rights holders have granted.
+
+The dependency manifests and the relevant upstream licence notices must be
+reviewed before redistributing a build, model artefact or dataset-derived
+material. In particular:
+
+- Ultralytics YOLO is used in the separately hosted inference service and is
+  subject to AGPL-3.0 Community licensing.
+- React, Vite, Clerk, the Hugging Face Gradio client and other package
+  dependencies retain their respective upstream licences and terms.
+- PlantVillage, PlantDoc and any other datasets must be used and redistributed
+  only in accordance with their applicable dataset licences and conditions.
+- The AgriScan name and logo are not licensed as trademarks by this software
+  licence.
+
+### Earlier public versions
+
+This AGPL-3.0-only notice applies to this repository version from the commit
+that introduces it, to the extent CDSA holds the necessary rights to license
+the relevant material. It does not purport to revoke or retrospectively
+change permissions already granted to recipients of earlier versions under
+any prior licence. Any historic licence grant and any third-party or
+contributor rights must be respected.
+
+### Source and notices
+
+The corresponding source for this repository is available at:
+https://github.com/CrossDomainSolutionArchitect/Agriscan
+
+For the complete AGPL-3.0 terms, see [LICENSE](./LICENSE) and
+https://www.gnu.org/licenses/agpl-3.0.html.
+
+For questions about this repository's licensing, contact CDSA – Cross Domain
+Solution Architect (Pty) Ltd through its official company contact channels.
